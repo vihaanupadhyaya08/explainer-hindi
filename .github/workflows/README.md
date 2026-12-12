@@ -2,8 +2,8 @@ name: Daily Hindi YouTube Short
 
 on:
   schedule:
-    - cron: "30 13 * * *"   # main run   (13:30 UTC = 7:00 PM IST)
-    - cron: "30 17 * * *"   # safety-net retry (11:00 PM IST); does nothing if today's video already went out
+    - cron: "30 9 * * *"    # main run   (09:30 UTC = 3:00 PM IST)
+    - cron: "30 13 * * *"   # safety-net retry (7:00 PM IST); does nothing if today's video already went out
   workflow_dispatch:
     inputs:
       topic:
